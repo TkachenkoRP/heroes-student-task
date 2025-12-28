@@ -1,6 +1,8 @@
 # Алгоритмы и структуры данных
 
-## Генерация армии противника (метод [generate](src/programs/GeneratePresetImpl.java))
+## Реализованные методы
+
+### Генерация армии противника (метод [generate](src/programs/GeneratePresetImpl.java))
 
 Алгоритмическая сложность: O(n*m)
 Алгоритм:
@@ -11,7 +13,7 @@
 * Не превышение лимита очков (maxPoints)
 * Случайное размещение на свободных координатах (x: 0-2, y: 0-20)
 
-## Симуляция боя (метод [simulate](src/programs/SimulateBattleImpl.java))
+### Симуляция боя (метод [simulate](src/programs/SimulateBattleImpl.java))
 
 Алгоритмическая сложность: O(N² log N)
 Алгоритм:
@@ -20,7 +22,7 @@
 * Приоритетная очередь для каждой армии, пересоздаваемая каждый раунд
 * Учёт погибших юнитов через проверку isAlive()
 
-## Отбор целей для атаки (метод [getSuitableUnits](src/programs/SuitableForAttackUnitsFinderImpl.java))
+### Отбор целей для атаки (метод [getSuitableUnits](src/programs/SuitableForAttackUnitsFinderImpl.java))
 
 Алгоритмическая сложность: O(n)
 Алгоритм:
@@ -30,7 +32,7 @@
   * Для правой армии: проверка правого соседа (row+1)
 * Фильтрация только живых юнитов
 
-## Поиск кратчайшего пути (метод [getTargetPath](src/programs/UnitTargetPathFinderImpl.java))
+### Поиск кратчайшего пути (метод [getTargetPath](src/programs/UnitTargetPathFinderImpl.java))
 
 Алгоритмическая сложность: O(W*H)
 Алгоритм:
@@ -38,3 +40,6 @@
 * 8-направленное движение (включая диагонали)
 * Представление препятствий через boolean grid
 * Восстановление пути через массив родителей
+
+## Библиотека
+[heroes_student_task.jar](out/artifacts/heroes_student_task_jar/heroes_student_task.jar)
